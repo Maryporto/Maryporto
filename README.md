@@ -14,13 +14,13 @@ Ao longo da graduação, venho desenvolvendo conhecimentos em programação, ban
 
 Tenho interesse em continuar evoluindo principalmente nas áreas de:
 
-- 🔐 Segurança da Informação
-- 🛡️ SOC e Monitoramento de Segurança
-- 📊 Análise de Logs e Dados
-- 🌐 Redes e Infraestrutura
-- 💻 Desenvolvimento de Software
-- 🐍 Python e automação
-- 🗄️ Banco de Dados
+-  Segurança da Informação
+-  SOC e Monitoramento de Segurança
+-  Análise de Logs e Dados
+-  Redes e Infraestrutura
+-  Desenvolvimento de Software
+-  Python e automação
+-  Banco de Dados
 
 ## 🚀 Habilidades
 
